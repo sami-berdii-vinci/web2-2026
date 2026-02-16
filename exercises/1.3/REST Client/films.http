@@ -1,0 +1,22 @@
+### Read all films
+GET http://localhost:3000/films
+
+### Read film with an ID of 2
+@baseUrl = http://localhost:3000
+GET {{baseUrl}}/films/2
+
+### Read all films meeting the filter
+GET {{baseUrl}}/films?minimum-duration=130
+
+### Create a film
+POST {{baseUrl}}/films
+Content-Type: application/json
+
+{
+    "title": "Les Schtroumpfs",
+    "director": "Peyo",
+    "duration": 131
+}
+
+
+
